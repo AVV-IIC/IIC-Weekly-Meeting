@@ -26,8 +26,6 @@
 
 **Legend:** ✅ = Present · ❌ = Absent · — = Not Recorded · `?` = Unclear source entry
 
-Attendance percentage = (Present ÷ (Present + Absent)) × 100. Not-recorded and unclear entries are excluded from the denominator.
-
 | S.No | Membership ID | Participant Name | Meeting #0.5 | Meeting #0.75 | Meeting #1 | Meeting #2 | Meeting #3 | Meeting #4 | Meeting #5 | Meeting #6 | Meeting #7 | Meeting #8 | Meeting #9 | Meeting #10 | Meeting #11 | Meeting #12 | Meeting #13 | Meeting #14 | Meeting #15 | Present | Absent | Recorded | Attendance % |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 1 | IIC8.0-SC-001 | Tejhashwini C B | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | 16 | 0 | 16 | 100.0% |
@@ -64,24 +62,11 @@ Attendance percentage = (Present ÷ (Present + Absent)) × 100. Not-recorded and
 | 32 | IIC8.0-SC-032 | Thilak Sujan K S | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ | ❌ | ❌ | ❌ | — | ❌ | 11 | 4 | 15 | 73.3% |
 | 33 | IIC8.0-SC-033 | Mithuraa Senthilkumar | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | — | ❌ | 5 | 11 | 16 | 31.2% |
 | 34 | IIC8.0-SC-034 | Vignesh V S | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | — | ✅ | 13 | 3 | 16 | 81.2% |
-| 35 | IIC8.0-SC-035 | Nivetha K | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 0 | 0 | 0 | N/A |
-| 36 | IIC8.0-SC-036 | Praveen Kumar D | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | 0 | 0 | 0 | N/A |
-| 37 | IIC8.0-SC-037 | Rishit Dev O | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | — | ✅ | 15 | 1 | 16 | 93.8% |
-| 38 | IIC8.0-SC-038 | Abhishta H Mallaya | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | — | ✅ | 13 | 1 | 14 | 92.9% |
-| 39 | IIC8.0-SC-039 | Rohith Kumar S S | — | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | — | ✅ | ✅ | ✅ | — | ✅ | 10 | 4 | 14 | 71.4% |
-| 40 | IIC8.0-SC-040 | Nithish Raajan N K | — | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | 13 | 2 | 15 | 86.7% |
-| 41 | IIC8.0-SC-041 | Mohamed Navith H | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | 14 | 1 | 15 | 93.3% |
-| 42 | IIC8.0-SC-042 | Srisha Satish Kanna | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ❌ | ✅ | — | ❌ | 11 | 2 | 13 | 84.6% |
-| 43 | IIC8.0-SC-043 | Sunath Reha Sreekumar | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ? | ❌ | ✅ | — | ❌ | 11 | 2 | 13 | 84.6% |
+| 35 | IIC8.0-SC-037 | Rishit Dev O | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | — | ✅ | 15 | 1 | 16 | 93.8% |
+| 36 | IIC8.0-SC-038 | Abhishta H Mallaya | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | — | ✅ | 13 | 1 | 14 | 92.9% |
+| 37 | IIC8.0-SC-039 | Rohith Kumar S S | — | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | — | ✅ | ✅ | ✅ | — | ✅ | 10 | 4 | 14 | 71.4% |
+| 38 | IIC8.0-SC-040 | Nithish Raajan N K | — | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | 13 | 2 | 15 | 86.7% |
+| 39 | IIC8.0-SC-041 | Mohamed Navith H | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | 14 | 1 | 15 | 93.3% |
+| 40 | IIC8.0-SC-042 | Srisha Satish Kanna | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ❌ | ✅ | — | ❌ | 11 | 2 | 13 | 84.6% |
+| 41 | IIC8.0-SC-043 | Sunath Reha Sreekumar | — | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ? | ❌ | ✅ | — | ❌ | 11 | 2 | 13 | 84.6% |
 
-
-## 3. Notes
-
-- Counts are recalculated directly from the source attendance columns for each meeting.
-- All 46 named entries in the source sheet are included, including three additional names listed without S.No. or Membership ID.
-- `X` is counted as Present and displayed as ✅.
-- `A` is counted as Absent and displayed as ❌.
-- Blank cells are counted as Not Recorded and displayed as —.
-- The `?` entry for Meeting #11 is listed as Unclear and is not counted as present or absent.
-- Meeting #14 (6 August) has no attendance marks recorded in the source sheet.
-- Attendance percentage excludes blank and unclear entries.
